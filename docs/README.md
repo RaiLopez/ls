@@ -1,8 +1,25 @@
-<table id='top' width='100%' border='0'><tr><td align='center' valign='middle' width='96'><picture><source media='(prefers-color-scheme: dark)' srcset='https://raw.githubusercontent.com/RaiLopez/RaiLopez/refs/heads/main/docs/ls/assets/icon_dark.png'><source media='(prefers-color-scheme: light)' srcset='https://raw.githubusercontent.com/RaiLopez/RaiLopez/refs/heads/main/docs/ls/assets/icon_light.png'><img src='https://raw.githubusercontent.com/RaiLopez/RaiLopez/refs/heads/main/docs/ls/assets/icon.png' width='48' alt='Icon' title='LS: Essential shared resources and core modules required for the Lost Scripts&trade; project to work with MOHO&nbsp;Pro Animation Software.' class='colorize'></picture></td><td align='right' valign='middle' width='916' nowrap>  <a href='https://moho.lostmarble.com/' title='Go to Moho® homepage...'><img src='https://img.shields.io/badge/For-Moho_14_Pro-orange' alt='Moho'></a> </td></tr></table>
+<!--{{% adjust-paths %}}-->
+<table id='top' width='100%' border='0'>
+    <tr>
+        <td align='center' valign='middle' width='96'>
+            <picture>
+                <source media='(prefers-color-scheme: dark)' srcset='assets/icon_dark.png'>
+                <source media='(prefers-color-scheme: light)' srcset='assets/icon_light.png'>
+                <img src='assets/icon.png' width='48' alt='Icon' title='LS: Essential shared resources and core modules required for the Lost Scripts&trade; project to work with MOHO Animation Software (NOT YET AVAILABLE).' class='colorize'>
+            </picture>
+        </td>
+        <td align='right' valign='middle' width='916' nowrap>
+            <a href='https://github.com/lost-scripts/ls/releases/latest/download/ls.zip' title='Download latest version...'><img src='https://img.shields.io/github/downloads/lost-scripts/ls/total?logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cGF0aCBmaWxsPSIjZWVlIiBkPSJNMjg4IDMyaC02NHYyMTRsLTc3LTc4LTQ1IDQ1IDE1NCAxNTUgMTU0LTE1NS00NS00NS03NyA3OHpNNjQgMzUyYTY0IDY0IDAgMCAwLTY0IDY0djMyYTY0IDY0IDAgMCAwIDY0IDY0aDM4NGE2NCA2NCAwIDAgMCA2NC02NHYtMzJhNjQgNjQgMCAwIDAtNjQtNjRIMzQ3bC00NiA0NWE2NCA2NCAwIDAgMS05MCAwbC00NS00NXptMzY4IDU2YTI0IDI0IDAgMSAxIDAgNDggMjQgMjQgMCAxIDEgMC00OHoiLz48L3N2Zz4=&color=blue&label=Download' alt='Download'></a> 
+            <a href='https://github.com/lost-scripts/ls/releases/latest' title='Go to release in GitHub...'><img src='https://img.shields.io/github/v/release/lost-scripts/ls?logo=github&color=yellow&label=Release' alt='Release'></a> 
+            <a href='https://moho.lostmarble.com/' title='Go to Moho® homepage...'><img src='https://img.shields.io/badge/For-Moho_-orange' alt='Moho'></a> 
+        </td>
+    </tr>
+</table>
+<!--{{% /adjust-paths %}}-->
 
 <!-- Pure Markdown style head...
 | ![Icon](icon.png "Icon") | [![h-1i]][h-1a] [![h-2i]][h-2a] [![h-3i]][h-3a] |
-| :--------------------------- | ----------------------------------------------: |
+| :----------------------- | ----------------------------------------------: |
 -->
 
 # *LS<sub><sup><sup> Core</sup></sup></sub>*
@@ -12,6 +29,13 @@ Provides all the necessary shared/common resources and helpers that *[Moho®](ht
 <br>
 
 ## *Featured Scripts*
+
+<table width='100%' border='3' class='card'><tr>
+    <td align='center' width='96'><a href='https://github.com/lost-scripts/ls_shapes'><picture><source media='(prefers-color-scheme: dark)' srcset='https://raw.githubusercontent.com/lost-scripts/lost-scripts/main/ScriptResources/ls_shapes/docs/assets/icon_dark.png'><source media='(prefers-color-scheme: light)' srcset='https://raw.githubusercontent.com/lost-scripts/lost-scripts/main/ScriptResources/ls_shapes/docs/assets/icon_light.png'><img src='https://raw.githubusercontent.com/lost-scripts/lost-scripts/main/ScriptResources/ls_shapes/docs/assets/icon.png' width='48' alt='Icon' class='colorize'></picture></a></td>
+    <td width='724'><div><a href='https://github.com/lost-scripts/ls_shapes'><strong>Shapes</strong></a><br>Persistent shape palette plus helpers for better Moho&reg; vector/s management.</div></td>
+    <td align='center' width='96'><a href='https://github.com/lost-scripts/ls_shapes/releases/latest/download/ls_shapes.zip'><img src='https://img.shields.io/badge/-%20-blue?style=flat&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cGF0aCBmaWxsPSIjZWVlIiBkPSJNMjg4IDMyaC02NHYyMTRsLTc3LTc4LTQ1IDQ1IDE1NCAxNTUgMTU0LTE1NS00NS00NS03NyA3OHpNNjQgMzUyYTY0IDY0IDAgMCAwLTY0IDY0djMyYTY0IDY0IDAgMCAwIDY0IDY0aDM4NGE2NCA2NCAwIDAgMCA2NC02NHYtMzJhNjQgNjQgMCAwIDAtNjQtNjRIMzQ3bC00NiA0NWE2NCA2NCAwIDAgMS05MCAwbC00NS00NXptMzY4IDU2YTI0IDI0IDAgMSAxIDAgNDggMjQgMjQgMCAxIDEgMC00OHoiLz48L3N2Zz4=' alt='Download' title='Download: ls_shapes.zip' width='96'></a></td>
+</tr></table>
+
 
 <!-- Pure Markdown style cards...
 | [![m1-1i]][m1-1a] | <div align="right">[![m1-3i]][m1-3a] [![m1-4i]][m1-4a] [![m1-5i]][m1-5a]</div> |
@@ -29,23 +53,8 @@ Provides all the necessary shared/common resources and helpers that *[Moho®](ht
 [m1-5a]: https://github.com/lost-scripts/ls_shapes_window "Release"
 -->
 
-<table width='100%' border='3' class='card'>
-			<tr>
-				<td align='center' width='96'><a href='https://github.com/RaiLopez/ls_shapes'><picture><source media='(prefers-color-scheme: dark)' srcset='https://raw.githubusercontent.com/RaiLopez/RaiLopez/refs/heads/main/docs/ls_shapes/assets/icon_dark.png'><source media='(prefers-color-scheme: light)' srcset='https://raw.githubusercontent.com/RaiLopez/RaiLopez/refs/heads/main/docs/ls_shapes/assets/icon_light.png'><img src='https://raw.githubusercontent.com/RaiLopez/RaiLopez/refs/heads/main/docs/ls_shapes/assets/icon.png' width='48' alt='Icon' class='colorize'></picture></a></td>
-				<td width='724'><a href='https://github.com/RaiLopez/ls_shapes'><strong>Shapes</strong></a><br>Persistent shape palette plus helpers for better Moho&reg; vector/s management.</td>
-				<td align='center' width='192'><a href='https://github.com/RaiLopez/ls_shapes/archive/refs/heads/main.zip'><img src='https://img.shields.io/github/downloads/RaiLopez/ls_shapes/total?logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cGF0aCBmaWxsPSIjZWVlIiBkPSJNMjg4IDMyYTMyIDMyIDAgMSAwLTY0IDB2MjQzbC03My03NGEzMiAzMiAwIDAgMC00NiA0NmwxMjggMTI4YzEzIDEyIDMzIDEyIDQ2IDBsMTI4LTEyOGEzMiAzMiAwIDAgMC00Ni00NmwtNzMgNzRWMzJ6TTY0IDM1MmMtMzUgMC02NCAyOS02NCA2NHYzMmMwIDM1IDI5IDY0IDY0IDY0aDM4NGMzNSAwIDY0LTI5IDY0LTY0di0zMmMwLTM1LTI5LTY0LTY0LTY0SDM0N2wtNDYgNDVhNjQgNjQgMCAwIDEtOTAgMGwtNDUtNDVINjR6bTM2OCA1NmEyNCAyNCAwIDEgMSAwIDQ4IDI0IDI0IDAgMSAxIDAtNDh6Ii8+PC9zdmc+&color=blue&label=' alt='Download' title='Download: ls_shapes.zip' width='160'></a></td>
-			</tr>
-		</table>
-<table width='100%' border='3' class='card'>
-			<tr>
-				<td align='center' width='96'><a href='https://github.com/RaiLopez/ls_wiggle'><picture><source media='(prefers-color-scheme: dark)' srcset='https://raw.githubusercontent.com/RaiLopez/RaiLopez/refs/heads/main/docs/ls_wiggle/assets/icon_dark.png'><source media='(prefers-color-scheme: light)' srcset='https://raw.githubusercontent.com/RaiLopez/RaiLopez/refs/heads/main/docs/ls_wiggle/assets/icon_light.png'><img src='https://raw.githubusercontent.com/RaiLopez/RaiLopez/refs/heads/main/docs/ls_wiggle/assets/icon.png' width='48' alt='Icon' class='colorize'></picture></a></td>
-				<td width='724'><a href='https://github.com/RaiLopez/ls_wiggle'><strong>Wiggle</strong></a><br>Animation helpers and mouse capturing for Moho&reg; Animation Software.</td>
-				<td align='center' width='192'><a href='https://github.com/RaiLopez/ls/releases/latest/download/ls.zip'><img src='https://img.shields.io/github/downloads/RaiLopez/ls_wiggle/total?logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cGF0aCBmaWxsPSIjZWVlIiBkPSJNMjg4IDMyYTMyIDMyIDAgMSAwLTY0IDB2MjQzbC03My03NGEzMiAzMiAwIDAgMC00NiA0NmwxMjggMTI4YzEzIDEyIDMzIDEyIDQ2IDBsMTI4LTEyOGEzMiAzMiAwIDAgMC00Ni00NmwtNzMgNzRWMzJ6TTY0IDM1MmMtMzUgMC02NCAyOS02NCA2NHYzMmMwIDM1IDI5IDY0IDY0IDY0aDM4NGMzNSAwIDY0LTI5IDY0LTY0di0zMmMwLTM1LTI5LTY0LTY0LTY0SDM0N2wtNDYgNDVhNjQgNjQgMCAwIDEtOTAgMGwtNDUtNDVINjR6bTM2OCA1NmEyNCAyNCAwIDEgMSAwIDQ4IDI0IDI0IDAgMSAxIDAtNDh6Ii8+PC9zdmc+&color=blue&label=' alt='Download' title='Download: ls_wiggle.zip' width='160'></a></td>
-			</tr>
-		</table>
-
-<!-- 
-<table width="100%" border="2" class="card">
+<!-- Alternative...
+<table width="100%" border="2" class="cardplus">
 	<tr>
 		<th width="96" valign="top">
 			<a href="/scripts/ls_shapes_window/" title="Go to ''Shapes Window'' page..."><img src="https://img.shields.io/badge/Shapes%20Window-blue.svg" width="96" height="20"></a>
@@ -67,74 +76,28 @@ Provides all the necessary shared/common resources and helpers that *[Moho®](ht
 		</td>
 	</tr>
 </table>
-
-<table width="100%" border="2" class="card">
-	<tr>
-		<th width="96" valign="top">
-			<a href="/scripts/other/ls_other_window/" title="Go to Script page..."><img src="https://img.shields.io/badge/Other%20Window%3F-red.svg" width="96" height="20"></a>
-		</th>
-		<th align="right" valign="middle" nowrap>
-			<a href="https://moho.lostmarble.com/" title="Go to Moho website"><img height="20px" src="https://img.shields.io/badge/For-Moho_Pro_14.3+-orange" alt="Moho version"></a>
-			<a href="https://github.com/lost-scripts/ls7_script/releases/latest" title="Go to download page"><img height="20px" src="https://img.shields.io/github/v/release/lost-scripts/ls7_script?logo=github" alt="GitHub version"></a>
-			<a href="#!" style="cursor: default;"><img height="20px" src="https://img.shields.io/github/downloads/lost-scripts/ls7_script/total.svg?color=yellow" alt="GitHub downloads"></a>
-		</th>
-	</tr>
-	<tr>
-		<td width="96" align="center" valign="middle">
-			<a inert href="#!" style="cursor: default;"><img src="assets/icon_fallback.png" alt="Icon" width="50%" class="colorize"></a>
-		</td>
-		<td width="1920" valign="middle">
-			<div>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi varius condimentum nibh pharetra posuere. Quisque aliquet velit at ex tempus rutrum. Cras luctus tellus eu magna auctor tempus. Nam volutpat, tellus at imperdiet accumsan, lorem massa feugiat justo, eget blandit metus turpis sit amet turpis. Nullam convallis velit vel pellentesque mattis. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Donec rhoncus neque mauris, vel faucibus est mattis nec...</div>
-		</td>
-	</tr>
-</table>
 -->
 <br>
 
 ## *Features*
 
-More than user-facing features, *LS<sub><sup><sup> Core</sup></sup></sub>* works under the hood not only to meet the development requirements of *Lost Scripts™* like the ones just above, but also to extend (within the limits) the scripting possibilities of the program with *new* kind of functions, methods, UI widgets and more...
+More than user-facing features, *LS<sub><sup><sup> Core</sup></sup></sub>* works under the hood not only to meet the development requirements of *Lost Scripts™* like the ones just above, but also to extend (within the limits) the scripting possibilities of the program with *new* kind of functions, methods, UI widgets and more!
 
-<br>
 
-## *Installation*
 
-Starting from you have already unzipped the downloaded file, you actually have two different installation methods...
+## *Installation* ![](assets/image_nothingtodohere.png "NOTHING TO DO HERE")
 
-<table width="100%" align="center" valign="top" border="2">
-	<tr>
-		<th scope="col" nowrap width="50%">
-			MANUAL
-		</th>
-		<th scope="col" nowrap width="50%">
-			ASSISTED
-		</th>
-	</tr>
-	<tr valign="top">
-		<td>
-			1. You'll get one or more of the following folders: <code>Menu / ScriptResources / Tool / Utility</code>.
-		</td>
-		<td>
-			1. From Moho's main menus, go to "Scripts -> Install Script..." and a window with some info will appear.
-		</td>
-	</tr>
-	<tr valign="top">
-		<td>
-			2. Drag & Drop (or Copy & Paste) them all into the <em>Scripts</em> folder of your <a href="https://manual.lostmarble.com/app/page/1bmBks7y8KPdbPd-ll9kQGPdZJfDf3Rq67BCp8F5Y-FI?p=1UxA8Gi5DttJku9AmFlSpO0gJw4U9flX3" title="Go to Moho manual">Custom Content Folder</a>.
-		</td>
-		<td>
-			2. Press <em>Select A Script Folder</em> button, browse to the just unzipped folder (e.g. ls_shapes_window) and select it.
-		</td>
-	</tr>
-	<tr valign="top">
-		<td>
-			3. Restart Moho® or press <kbd>Alt + Shift + Ctrl + L</kbd> to <em>Reload Tools And Brushes</em> and the script should appear in <em>Tools</em> palette and/or under <em>Scripts</em> menu.
-		</td>
-		<td>
-			3. That done, the script should appear in <em>Tools</em> palette and/or under <em>Scripts</em> menu. See chapter <a href="https://manual.lostmarble.com/app/page/1IOuEOfMa7kUwqYPi2ABDhwoWE_KXB1OBCC5ib__iyIE?p=1UxA8Gi5DttJku9AmFlSpO0gJw4U9flX3" title="Go to Moho manual">23.17 Install Script...</a> of Moho® user's manual for further details.
-		</td>
-	</tr>
-</table>
+~~Starting from you have already unzipped the downloaded file~~*, and regardless of whether it is the Core or any other script, you actually have two different installation methods...
+
+***No Download Available (Yet!):** Due to its initial stage, all Core dependencies are already compiled and automatically embedded inside each standalone script pack from the catalog (e.g., _ls_shapes_). Since they already contain everything you need to make them work on your system, there is no need to install anything else from here at the moment... 
+
+| MANUAL (RECOMMENDED)                                                             | ASSISTED BY MOHO®                                                                |
+| -------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
+| 1. You'll get some of these folders:  `Menu / ScriptResources / Tool / Utility`  | 1. In Moho®, go to "Scripts > Install Script…" to open the installation wizard*  |
+| 2. Place'em all into the *Scripts* folder of your [Custom Content Folder][3-1a]  | 2. Click *Select A Script Folder*, browse to the unzipped folder & **select it** |
+| 3. Restart Moho or press `Alt + Shift + Ctrl + L` to *Reload Tools And Brushes*  | *  More details in chapter [23.17 Install Script…][3-2a] of Moho® user's manual  |
+
+And that's it! All dependencies will have been updated and the script should appear in the *Tools* palette and/or in the *Scripts* menu if applicable.
 
 > ⚠ **WARNING:** Please, make sure you have uninstalled every *Lost Script* on your system before removing any shared resource or they may start throwing errors or stop working. For uninstalling a script, just remove any file and folder matching its name and restart Moho® or *Reload Tools And Brushes* if necessary.
 
@@ -167,5 +130,5 @@ Suggestions and bugs can be reported in the [<i>Issues</i>](https://github.com/l
 [h-3i]: https://img.shields.io/github/downloads/repo-size/lost-scripts/ls/latest/total "Downloads"
 [h-3a]: https://github.com/lost-scripts/ls/latest "Downloads"
 
-[3-1a]: https://manual.lostmarble.com/app/page/1bmBks7y8KPdbPd-ll9kQGPdZJfDf3Rq67BCp8F5Y-FI?p=1UxA8Gi5DttJku9AmFlSpO0gJw4U9flX3
-[3-2a]: https://manual.lostmarble.com/app/page/1IOuEOfMa7kUwqYPi2ABDhwoWE_KXB1OBCC5ib__iyIE?p=1UxA8Gi5DttJku9AmFlSpO0gJw4U9flX3
+[3-1a]: https://manual.lostmarble.com/app/page/1bmBks7y8KPdbPd-ll9kQGPdZJfDf3Rq67BCp8F5Y-FI?p=1UxA8Gi5DttJku9AmFlSpO0gJw4U9flX3 "Go to Moho® Manual..."
+[3-2a]: https://manual.lostmarble.com/app/page/1IOuEOfMa7kUwqYPi2ABDhwoWE_KXB1OBCC5ib__iyIE?p=1UxA8Gi5DttJku9AmFlSpO0gJw4U9flX3 "Go to Moho® Manual..."
